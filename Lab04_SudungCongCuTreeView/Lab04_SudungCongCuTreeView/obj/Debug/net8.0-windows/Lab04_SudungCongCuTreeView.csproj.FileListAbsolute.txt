@@ -1,0 +1,17 @@
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\bin\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.exe
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\bin\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.deps.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\bin\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.runtimeconfig.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\bin\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\bin\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.Form1.resources
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.Properties.Resources.resources
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.csproj.GenerateResource.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.AssemblyInfoInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.AssemblyInfo.cs
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.csproj.CoreCompileInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\refint\Lab04_SudungCongCuTreeView.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\Lab04_SudungCongCuTreeView.genruntimeconfig.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab04_SudungCongCuTreeView\Lab04_SudungCongCuTreeView\obj\Debug\net8.0-windows\ref\Lab04_SudungCongCuTreeView.dll

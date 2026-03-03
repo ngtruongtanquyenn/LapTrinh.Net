@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lab_07_QLNV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36EF8274-DA31-F37A-CF7C-41812FA7CF37}|Lab_07_QLNV\\Lab_07_QLNV.csproj|d:\\hoc tap\\laptrinh.net\\all_of_lap\\lab_07_qlnv\\lab_07_qlnv\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36EF8274-DA31-F37A-CF7C-41812FA7CF37}|Lab_07_QLNV\\Lab_07_QLNV.csproj|solutionrelative:lab_07_qlnv\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EF8274-DA31-F37A-CF7C-41812FA7CF37}|Lab_07_QLNV\\Lab_07_QLNV.csproj|d:\\hoc tap\\laptrinh.net\\all_of_lap\\lab_07_qlnv\\lab_07_qlnv\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36EF8274-DA31-F37A-CF7C-41812FA7CF37}|Lab_07_QLNV\\Lab_07_QLNV.csproj|solutionrelative:lab_07_qlnv\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lab_07_QLNV\\Lab_07_QLNV\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab_07_QLNV\\Form1.cs",
+              "ToolTip": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lab_07_QLNV\\Lab_07_QLNV\\Form1.cs",
+              "RelativeToolTip": "Lab_07_QLNV\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:23:45.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lab_07_QLNV\\Lab_07_QLNV\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab_07_QLNV\\Form1.cs",
+              "ToolTip": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lab_07_QLNV\\Lab_07_QLNV\\Form1.cs [Design]",
+              "RelativeToolTip": "Lab_07_QLNV\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:18:07.371Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

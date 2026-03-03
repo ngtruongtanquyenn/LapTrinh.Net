@@ -1,0 +1,14 @@
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\bin\Debug\net8.0\Lap-01.exe
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\bin\Debug\net8.0\Lap-01.deps.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\bin\Debug\net8.0\Lap-01.runtimeconfig.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\bin\Debug\net8.0\Lap-01.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\bin\Debug\net8.0\Lap-01.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.AssemblyInfoInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.AssemblyInfo.cs
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.csproj.CoreCompileInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\refint\Lap-01.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\Lap-01.genruntimeconfig.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lap-01\Lap-01\obj\Debug\net8.0\ref\Lap-01.dll

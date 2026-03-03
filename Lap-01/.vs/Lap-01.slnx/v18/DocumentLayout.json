@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|d:\\hoc tap\\laptrinh.net\\all_of_lap\\lap-01\\lap-01\\lab-01-ex1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|solutionrelative:lap-01\\lab-01-ex1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|d:\\hoc tap\\laptrinh.net\\all_of_lap\\lap-01\\lap-01\\lab-01-ex4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|solutionrelative:lap-01\\lab-01-ex4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|d:\\hoc tap\\laptrinh.net\\all_of_lap\\lap-01\\lap-01\\lab-01-ex3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|solutionrelative:lap-01\\lab-01-ex3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|d:\\hoc tap\\laptrinh.net\\all_of_lap\\lap-01\\lap-01\\lab-01-ex2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77F73F7F-E89F-50D9-E736-1EEFC5BA489B}|Lap-01\\Lap-01.csproj|solutionrelative:lap-01\\lab-01-ex2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab-01-ex4.cs",
+              "DocumentMoniker": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex4.cs",
+              "RelativeDocumentMoniker": "Lap-01\\Lab-01-ex4.cs",
+              "ToolTip": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex4.cs",
+              "RelativeToolTip": "Lap-01\\Lab-01-ex4.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:03:17.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lab-01-ex2.cs",
+              "DocumentMoniker": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex2.cs",
+              "RelativeDocumentMoniker": "Lap-01\\Lab-01-ex2.cs",
+              "ToolTip": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex2.cs",
+              "RelativeToolTip": "Lap-01\\Lab-01-ex2.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwGsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:39:27.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab-01-ex1.cs",
+              "DocumentMoniker": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex1.cs",
+              "RelativeDocumentMoniker": "Lap-01\\Lab-01-ex1.cs",
+              "ToolTip": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex1.cs",
+              "RelativeToolTip": "Lap-01\\Lab-01-ex1.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAUwGYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:38:54.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab-01-ex3.cs",
+              "DocumentMoniker": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex3.cs",
+              "RelativeDocumentMoniker": "Lap-01\\Lab-01-ex3.cs",
+              "ToolTip": "D:\\Hoc Tap\\LapTrinh.Net\\All_of_lap\\Lap-01\\Lap-01\\Lab-01-ex3.cs",
+              "RelativeToolTip": "Lap-01\\Lab-01-ex3.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAiwDIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T11:55:30.673Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

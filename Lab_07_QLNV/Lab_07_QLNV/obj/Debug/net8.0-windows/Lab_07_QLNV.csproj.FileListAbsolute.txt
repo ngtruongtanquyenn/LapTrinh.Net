@@ -1,0 +1,16 @@
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\bin\Debug\net8.0-windows\Lab_07_QLNV.exe
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\bin\Debug\net8.0-windows\Lab_07_QLNV.deps.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\bin\Debug\net8.0-windows\Lab_07_QLNV.runtimeconfig.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\bin\Debug\net8.0-windows\Lab_07_QLNV.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\bin\Debug\net8.0-windows\Lab_07_QLNV.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.Form1.resources
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.csproj.GenerateResource.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.AssemblyInfoInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.AssemblyInfo.cs
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.csproj.CoreCompileInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\refint\Lab_07_QLNV.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\Lab_07_QLNV.genruntimeconfig.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_07_QLNV\Lab_07_QLNV\obj\Debug\net8.0-windows\ref\Lab_07_QLNV.dll
